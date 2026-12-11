@@ -1,5 +1,5 @@
 {
-    "version": "1.15.0-alpha.17",
+    "version": "1.15.0-alpha.18",
     "description": "The universal proxy platform, sing-box with custom APIs by reF1nd",
     "homepage": "https://github.com/reF1nd/sing-box",
     "license": "GPL-3.0-or-later",
@@ -10,14 +10,14 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/reF1nd/sing-box-releases/releases/download/v1.15.0-alpha.17-reF1nd/sing-box-1.15.0-alpha.17-reF1nd-windows-amd64v3.zip",
-            "hash": "8a6f52a6b84c75c5327bf26657e22d6b8de277e73ed93b3af30a3c172dc18d49",
-            "extract_dir": "sing-box-1.15.0-alpha.17-reF1nd-windows-amd64v3"
+            "url": "https://github.com/reF1nd/sing-box-releases/releases/download/v1.15.0-alpha.18-reF1nd/sing-box-1.15.0-alpha.18-reF1nd-windows-amd64v3.zip",
+            "hash": "5013dba9cd33cae103b30df77e7d4b5e319cfbb56c568589e7370037293be749",
+            "extract_dir": "sing-box-1.15.0-alpha.18-reF1nd-windows-amd64v3"
         },
         "arm64": {
-            "url": "https://github.com/reF1nd/sing-box-releases/releases/download/v1.15.0-alpha.17-reF1nd/sing-box-1.15.0-alpha.17-reF1nd-windows-arm64.zip",
-            "hash": "5fc114304c0d4595581325139678b6d6c1e68937296061df1daad26cddfc985f",
-            "extract_dir": "sing-box-1.15.0-alpha.17-reF1nd-windows-arm64"
+            "url": "https://github.com/reF1nd/sing-box-releases/releases/download/v1.15.0-alpha.18-reF1nd/sing-box-1.15.0-alpha.18-reF1nd-windows-arm64.zip",
+            "hash": "dfbb3fd461c85432640210dac52398174b77a829408a133f250495ab41dad1e3",
+            "extract_dir": "sing-box-1.15.0-alpha.18-reF1nd-windows-arm64"
         }
     },
     "pre_install": [

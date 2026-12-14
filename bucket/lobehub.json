@@ -1,6 +1,6 @@
 {
     "version": "2.3.9",
-    "description": "LobeHub - an open-source, modern design AI Agent Workspace.",
+    "description": "LobeHub - an open-source AI Agent Workspace.",
     "homepage": "https://github.com/lobehub/lobehub",
     "license": "LobeHub Community License",
     "architecture": {

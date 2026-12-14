@@ -15,18 +15,15 @@
             "Remove-Item -LiteralPath \"$dir\\`$PLUGINSDIR\", \"$dir\\`$R0\" -Force -Recurse -ErrorAction SilentlyContinue"
         ]
     },
-    "bin": [
-        [
-            "LobeHub.exe",
-            "lobehub-canary"
-        ]
-    ],
+    "bin": "LobeHub.exe",
     "shortcuts": [
         [
             "LobeHub.exe",
-            "LobeHub Canary"
+            "LobeHub Canary",
+            "--user-data-dir=\"$dir\\User Data\""
         ]
     ],
+    "persist": "User Data",
     "checkver": {
         "url": "https://api.github.com/repos/lobehub/lobehub/releases?per_page=100",
         "jsonpath": "$[?(@.prerelease == true)].tag_name",

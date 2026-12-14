@@ -18,11 +18,9 @@
     "shortcuts": [
         [
             "5EClient.exe",
-            "5E对战平台",
-            "--user-data-dir=\"$dir\\User Data\""
+            "5E对战平台"
         ]
     ],
-    "persist": "User Data",
     "checkver": {
         "url": "https://oss-arena.5eplay.com/client/latest.yml",
         "regex": "(?m)^path:[ \\t]*5EClient-(\\d+(?:\\.\\d+)+)\\.exe[ \\t]*\\r?$"

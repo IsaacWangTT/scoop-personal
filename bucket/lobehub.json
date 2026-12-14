@@ -19,9 +19,11 @@
     "shortcuts": [
         [
             "LobeHub.exe",
-            "LobeHub"
+            "LobeHub",
+            "--user-data-dir=\"$dir\\User Data\""
         ]
     ],
+    "persist": "User Data",
     "checkver": "github",
     "autoupdate": {
         "architecture": {

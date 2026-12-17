@@ -1,5 +1,5 @@
 {
-    "version": "3.2.36",
+    "version": "3.2.37",
     "description": "ATK Hub / VXE",
     "homepage": "https://vxe.com",
     "license": "Freeware",
@@ -11,8 +11,8 @@
         "卸载开机自启命令:",
         "& \"$env:USERPROFILE\\scoop\\apps\\atk-hub\\current\\resources\\service\\atk-hub-service.exe\" uninstall"
     ],
-    "url": "https://dl-global.atk.io/ATK-hub/atk-hub-3.2.36.exe#/dl.7z",
-    "hash": "162ef9a370a9be870216861a02ddfbf586ac5290e19d6a43fed25d40bc350eca",
+    "url": "https://dl-global.atk.io/ATK-hub/atk-hub-3.2.37.exe#/dl.7z",
+    "hash": "3e79db693ae6dbbf8e958db4f1a11769cd9db5d60027bcbc87a1da24ec70435d",
     "installer": {
         "script": [
             "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-64.7z\" \"$dir\"",

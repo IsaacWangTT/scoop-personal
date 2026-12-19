@@ -1,16 +1,16 @@
 {
-    "version": "1.3.0",
+    "version": "1.3.1",
     "description": "PCL Unlock版 恢复PCL的下载功能",
     "homepage": "https://github.com/zitzhen/PCL-CE-Unlock",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/PCL-Community/PCL-CE/releases/download/v2.15.1/PCL2_CE_Release_x64.exe#/PCL2_CE.exe",
-            "hash": "168bd8369d5ed4e5478942677562913330ef1d30a5193870af910bd18198050c"
+            "url": "https://github.com/zitzhen/PCL-CE-Unlock/releases/download/v1.3.1/PCL_CE_ZIT_Studio_Unlock_Release_x64.exe#/PCL2_CE_Unlock.exe",
+            "hash": "8091f99543c8fcc5b9c6f674ea86cc2ed6af2b810b130a2b74f805e3fbee1f36"
         },
         "arm64": {
-            "url": "https://github.com/PCL-Community/PCL-CE/releases/download/v2.15.1/PCL2_CE_Release_ARM64.exe#/PCL2_CE.exe",
-            "hash": "e4f6a027b85c06730a038aa3fe9656b4dd63a026f181856d6c190926761606da"
+            "url": "https://github.com/zitzhen/PCL-CE-Unlock/releases/download/v1.3.1/PCL_CE_ZIT_Studio_Unlock_Release_ARM64.exe#/PCL2_CE_Unlock.exe",
+            "hash": "a8bf8e5f1247cfa6ebd1317f0c9ae493e7fd31bbddb8717dbc413a1b58b9bd36"
         }
     },
     "bin": "PCL2_CE.exe",

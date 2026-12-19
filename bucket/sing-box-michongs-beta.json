@@ -1,16 +1,16 @@
 {
-    "version": "1.15.0-beta.2-xiaobaf14g.2",
+    "version": "1.15.0-beta.3-xiaobaf14g.1",
     "description": "The universal proxy platform, MiChongs prerelease build",
     "homepage": "https://github.com/MiChongs/sing-box",
     "license": "GPL-3.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/MiChongs/sing-box/releases/download/v1.15.0-beta.2-xiaobaf14g.2/sing-box-1.15.0-beta.2-xiaobaf14g.2-windows-amd64-v3.tar.gz",
-            "hash": "fb6ff3466be91fb685ac619e278074d2a74751f9b613865186d240d0f636ccf4"
+            "url": "https://github.com/MiChongs/sing-box/releases/download/v1.15.0-beta.3-xiaobaf14g.1/sing-box-1.15.0-beta.3-xiaobaf14g.1-windows-amd64-v3.tar.gz",
+            "hash": "f6bb4c43af37feffb005bad023032652e920ae1f67621768db2d0706efba42e4"
         },
         "arm64": {
-            "url": "https://github.com/MiChongs/sing-box/releases/download/v1.15.0-beta.2-xiaobaf14g.2/sing-box-1.15.0-beta.2-xiaobaf14g.2-windows-arm64.tar.gz",
-            "hash": "fa539cd105e663141604261c7a8b4e0b3179137a43d571597b559eb8274865ba"
+            "url": "https://github.com/MiChongs/sing-box/releases/download/v1.15.0-beta.3-xiaobaf14g.1/sing-box-1.15.0-beta.3-xiaobaf14g.1-windows-arm64.tar.gz",
+            "hash": "359a8d32bdf9547742f7b6a0eb5bbd582cccad212eb670ff6c9a6b284d3e4f2e"
         }
     },
     "pre_install": [

@@ -1,0 +1,38 @@
+{
+    "version": "4.8.5",
+    "description": "MoePal 网盘管理工具",
+    "homepage": "https://oplist.movo.top/@s/Z6CjgUXq",
+    "license": "Unknown",
+    "architecture": {
+        "64bit": {
+            "url": "https://oplist.movo.top/sd/Z6CjgUXq/moepal-4.8.5-windows-x64-setup.exe",
+            "hash": "14302f82b8ecbcf3a217fdc4246f1d0670ba129219fcb1cad32944f00453c421"
+        }
+    },
+    "innosetup": true,
+    "post_install": [
+        "if (-not (Test-Path -LiteralPath (Join-Path $dir 'MoePal.exe') -PathType Leaf)) { throw 'MoePal.exe was not found after extraction.' }"
+    ],
+    "shortcuts": [
+        [
+            "MoePal.exe",
+            "MoePal"
+        ]
+    ],
+    "checkver": {
+        "url": "https://oplist.movo.top/sd/Z6CjgUXq/tree.txt",
+        "script": [
+            "$versions = [regex]::Matches([string]$page, '(?im)^[ \\t]*moepal-([0-9]+\\.[0-9]+\\.[0-9]+)-windows-x64-setup\\.exe[ \\t]*\\r?$') | ForEach-Object { [version]$_.Groups[1].Value }",
+            "$latest = $versions | Sort-Object -Descending | Select-Object -First 1",
+            "if ($latest) { $latest.ToString() }"
+        ],
+        "regex": "^([0-9]+\\.[0-9]+\\.[0-9]+)$"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://oplist.movo.top/sd/Z6CjgUXq/moepal-$version-windows-x64-setup.exe"
+            }
+        }
+    }
+}

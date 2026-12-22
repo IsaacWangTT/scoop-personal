@@ -1,10 +1,10 @@
 {
     "homepage": "https://pvp.wanmei.com/",
     "description": "Esport arena operated by Perfect World",
-    "version": "1.0.26111211",
+    "version": "1.0.26111211_8",
     "license": "Proprietary",
-    "url": "https://client.wmpvp.com/download/perfectworldarena_win32_v1.0.26111211_0.exe#/dl.7z",
-    "hash": "sha512:56a9c7fc8305efa89ab06fc6a0fb926a25f7e74cbb3360f7dbabd15608f4ffaf1030ad790e068ae99bfdaf2964f70077789c8807bd4573513894363f0b1ccbf5",
+    "url": "https://client.wmpvp.com/download/perfectworldarena_win32_v1.0.26111211_8.exe#/dl.7z",
+    "hash": "sha512:97ff7a5954483e2b0db02412049258566ce657cee7e5aeae67d7b6b2997b74e96c7a163dc0ffe494bae3fc9aa00b97057dd6b12933802f82b0822663fc8ef885",
     "installer": {
         "script": [
             "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-32.7z\" \"$dir\"",
@@ -19,13 +19,13 @@
     ],
     "checkver": {
         "url": "https://client.wmpvp.com/download/latest.yml",
-        "regex": "path:\\s*(?<filename>perfectworldarena_win32_v(?<version>[\\d.]+)(?:_\\d+)?\\.exe)"
+        "regex": "(?m)^path:[ \\t]*(?<filename>perfectworldarena_win32_v(?<version>[0-9]+(?:\\.[0-9]+)+(?:_[0-9]+)?)\\.exe)[ \\t]*\\r?$"
     },
     "autoupdate": {
         "url": "https://client.wmpvp.com/download/$matchFilename#/dl.7z",
         "hash": {
             "url": "https://client.wmpvp.com/download/latest.yml",
-            "regex": "sha512: $base64"
+            "regex": "(?m)^sha512:[ \\t]*$base64[ \\t]*\\r?$"
         }
     }
 }

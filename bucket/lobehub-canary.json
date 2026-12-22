@@ -1,12 +1,12 @@
 {
-    "version": "2.3.12-canary.1",
+    "version": "2.3.12-canary.3",
     "description": "LobeHub Desktop Canary - an open-source AI Agent Workspace.",
     "homepage": "https://github.com/lobehub/lobehub",
     "license": "LobeHub Community License",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/lobehub/lobehub/releases/download/v2.3.12-canary.1/LobeHub-2.3.12-canary.1-setup.exe#/dl.7z",
-            "hash": "ddd1beb2e61b88d09a63f36b0c1af59ab454cbde3f62c40441de868bb12bceb4"
+            "url": "https://github.com/lobehub/lobehub/releases/download/v2.3.12-canary.3/LobeHub-2.3.12-canary.3-setup.exe#/dl.7z",
+            "hash": "2d5e7b5f4ad541586ff714e96cd1267fa5df5054b79c4dd34e609ea5b3d357b5"
         }
     },
     "installer": {

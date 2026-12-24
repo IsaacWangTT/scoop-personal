@@ -1,10 +1,10 @@
 {
     "homepage": "https://pvp.wanmei.com/",
     "description": "Esport arena operated by Perfect World",
-    "version": "1.0.26111211_8",
+    "version": "1.0.26111211_10",
     "license": "Proprietary",
-    "url": "https://client.wmpvp.com/download/perfectworldarena_win32_v1.0.26111211_8.exe#/dl.7z",
-    "hash": "sha512:97ff7a5954483e2b0db02412049258566ce657cee7e5aeae67d7b6b2997b74e96c7a163dc0ffe494bae3fc9aa00b97057dd6b12933802f82b0822663fc8ef885",
+    "url": "https://client.wmpvp.com/download/perfectworldarena_win32_v1.0.26111211_10.exe#/dl.7z",
+    "hash": "sha512:3288c97fbd1201a6450d5456ec9217e40a49524f2ab1426465618d82a56c519531fad57d214ef3bb3c59b53dbc415edccbb21bcb3e2fe529194a599220c8f400",
     "installer": {
         "script": [
             "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-32.7z\" \"$dir\"",

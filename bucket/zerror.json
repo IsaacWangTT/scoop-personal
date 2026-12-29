@@ -1,17 +1,15 @@
 {
-    "version": "2.3.3",
+    "version": "2.3.4",
     "description": "基于 Tauri 和 Vue 的 AI 题库应用，支持 OCS、自定义 AI 供应商和模型",
     "homepage": "https://github.com/Miaozeqiu/ZError",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Miaozeqiu/ZError/releases/download/v2.3.3/ZError_2.3.3_x64-setup.exe#/dl.7z",
-            "hash": "cc4b174a0667213c8d36a6d4b79b7166d1af1c461e7ae27728d0fb9ff14b6b2b"
+            "url": "https://github.com/Miaozeqiu/ZError/releases/download/v2.3.4/ZError_2.3.4_x64-setup.exe#/dl.7z",
+            "hash": "15a4d14103be20eb816412bad6ca2c426793e49ff59a49d549676ec3b73dd338"
         }
     },
-    "pre_install": [
-        "Remove-Item -LiteralPath (Join-Path $dir '$PLUGINSDIR'), (Join-Path $dir 'uninstall.exe') -Recurse -Force -ErrorAction SilentlyContinue"
-    ],
+    "pre_install": "Remove-Item -LiteralPath (Join-Path $dir '$PLUGINSDIR'), (Join-Path $dir 'uninstall.exe') -Recurse -Force -ErrorAction SilentlyContinue",
     "bin": [
         [
             "zerror-cli.exe",

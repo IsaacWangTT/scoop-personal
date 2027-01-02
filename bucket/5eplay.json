@@ -1,12 +1,12 @@
 {
     "homepage": "https://arena.5eplay.com/",
     "description": "5E对战平台，面向 CS2 的竞技对战平台",
-    "version": "8.2.9",
+    "version": "8.2.11",
     "license": "Proprietary",
     "architecture": {
         "64bit": {
-            "url": "https://oss-arena.5eplay.com/client/5EClient-8.2.9.exe#/dl.7z",
-            "hash": "sha512:88a4b97fd75748426dd8b2ea0928e916d871b5ddc102d02e1d8f5e8e9a0e99f671396de75729a1f0be73680056b993c4d40eac98252213cc54363632f2355d2d"
+            "url": "https://oss-arena.5eplay.com/client/5EClient-8.2.11.exe#/dl.7z",
+            "hash": "sha512:b1a1ac47bbf0aedd40557d2ac811dcabd9e1bda352ef411d40cc006135fa7f5f38f2a17e30e0b9ebc1bcadaf8ec0c329241999b179887c2ffd8abafb3473af8b"
         }
     },
     "installer": {
